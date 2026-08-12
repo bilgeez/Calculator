@@ -78,7 +78,7 @@ function App() {
       const expression = display;
 
       const response = await fetch(
-        "http://192.168.1.8:9000/calculate",
+        "/api/calculate",
         {
           method: "POST",
           headers: {
